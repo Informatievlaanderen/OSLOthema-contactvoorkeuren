@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- VOC: Apply PascalCase and CamelCase
+- VOC: Use values of label-nl for missing values in ap-label-nl
+- VOC: Replace http://schema.org with https://schema.org
+- VOC: Replace abbreviations
+- VOC: Capitalise sentences
+
+### Removed
+- VOC: Empty `ap-usageNote-nl` values
+- VOC: Empty `usageNote-nl` values
+- VOC: Empty `usageNote-en` values
+- VOC: Empty `ap-definition-nl` values
+- VOC: Empty `definition-en` values
+- VOC: Empty `definition-nl` values
+
 ## 21 okt 2019
 - initiele upload in contactvoorkeuren
 
